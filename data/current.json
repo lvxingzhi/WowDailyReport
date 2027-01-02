@@ -1,9 +1,9 @@
 {
   "meta": {
     "season": "至暗之夜S1",
-    "generatedAt": "2027-01-01T05:53:36",
-    "dataCount": 162,
-    "latestDate": "20270101"
+    "generatedAt": "2027-01-02T05:21:44",
+    "dataCount": 163,
+    "latestDate": "20270102"
   },
   "daily": [
     {
@@ -37493,6 +37493,222 @@
     },
     {
       "date": "20270101",
+      "season": "至暗之夜S1",
+      "seasonWeek": 41,
+      "weeksRemaining": 0,
+      "daysRemaining": 0,
+      "rank1": {
+        "score": 0.0,
+        "player": "",
+        "class": "",
+        "team": []
+      },
+      "top1Pct": 4035.99,
+      "top09Pct": null,
+      "top009Pct": null,
+      "top01Pct": 4268.21,
+      "totalPopulation": 1707667,
+      "pop01": 1708,
+      "pop1": 17079,
+      "faithSpecs": [
+        {
+          "name": "T血DK",
+          "score": 0.0
+        },
+        {
+          "name": "D冰DK",
+          "score": 0.0
+        },
+        {
+          "name": "D邪DK",
+          "score": 0.0
+        },
+        {
+          "name": "D噬灭",
+          "score": 0.0
+        },
+        {
+          "name": "D浩劫",
+          "score": 0.0
+        },
+        {
+          "name": "T复仇",
+          "score": 0.0
+        },
+        {
+          "name": "D鸟德",
+          "score": 0.0
+        },
+        {
+          "name": "D野德",
+          "score": 0.0
+        },
+        {
+          "name": "T熊T",
+          "score": 0.0
+        },
+        {
+          "name": "H奶德",
+          "score": 0.0
+        },
+        {
+          "name": "D增辉",
+          "score": 0.0
+        },
+        {
+          "name": "D湮灭",
+          "score": 0.0
+        },
+        {
+          "name": "H恩护",
+          "score": 0.0
+        },
+        {
+          "name": "D兽王",
+          "score": 0.0
+        },
+        {
+          "name": "D射击",
+          "score": 0.0
+        },
+        {
+          "name": "D生存",
+          "score": 0.0
+        },
+        {
+          "name": "D奥法",
+          "score": 0.0
+        },
+        {
+          "name": "D火法",
+          "score": 0.0
+        },
+        {
+          "name": "D冰法",
+          "score": 0.0
+        },
+        {
+          "name": "T酒仙",
+          "score": 0.0
+        },
+        {
+          "name": "H奶僧",
+          "score": 0.0
+        },
+        {
+          "name": "D踏风",
+          "score": 0.0
+        },
+        {
+          "name": "H奶骑",
+          "score": 0.0
+        },
+        {
+          "name": "T防骑",
+          "score": 0.0
+        },
+        {
+          "name": "D惩戒",
+          "score": 0.0
+        },
+        {
+          "name": "H戒律",
+          "score": 0.0
+        },
+        {
+          "name": "H神牧",
+          "score": 0.0
+        },
+        {
+          "name": "D暗牧",
+          "score": 0.0
+        },
+        {
+          "name": "D刺杀",
+          "score": 0.0
+        },
+        {
+          "name": "D狂徒",
+          "score": 0.0
+        },
+        {
+          "name": "D敏锐",
+          "score": 0.0
+        },
+        {
+          "name": "D元素",
+          "score": 0.0
+        },
+        {
+          "name": "D增强",
+          "score": 0.0
+        },
+        {
+          "name": "H奶萨",
+          "score": 0.0
+        },
+        {
+          "name": "D痛苦",
+          "score": 0.0
+        },
+        {
+          "name": "D恶魔",
+          "score": 0.0
+        },
+        {
+          "name": "D毁灭",
+          "score": 0.0
+        },
+        {
+          "name": "D武器",
+          "score": 0.0
+        },
+        {
+          "name": "D狂暴",
+          "score": 0.0
+        },
+        {
+          "name": "T防战",
+          "score": 0.0
+        }
+      ],
+      "dungeons": [
+        {
+          "name": "执政团之座",
+          "level": 24
+        },
+        {
+          "name": "节点希纳斯",
+          "level": 25
+        },
+        {
+          "name": "艾杰斯亚学院",
+          "level": 24
+        },
+        {
+          "name": "萨隆矿坑",
+          "level": 25
+        },
+        {
+          "name": "迈萨拉洞窟",
+          "level": 25
+        },
+        {
+          "name": "通天峰",
+          "level": 24
+        },
+        {
+          "name": "风行者之塔",
+          "level": 25
+        },
+        {
+          "name": "魔导师平台",
+          "level": 25
+        }
+      ]
+    },
+    {
+      "date": "20270102",
       "season": "至暗之夜S1",
       "seasonWeek": 41,
       "weeksRemaining": 0,
